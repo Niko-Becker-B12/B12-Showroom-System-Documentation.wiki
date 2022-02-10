@@ -14,7 +14,8 @@ Yes, we're using events to handle basically everything.
 They work fairly quickly, are (mostly) easy to use, and are easily understood.
 They're also greatly optimized, generating (almost) no overhead.
 
-If you're creating events yourself, please note that events you assign inside the editor can only hold one delegate
+If you're creating events yourself, please note that events you assign inside the editor can only hold one delegate,
+events assigned inside a script can have as many delegates as you want/need.
 
 ## Creating your 1st Sub-Level
 
