@@ -10,10 +10,13 @@ insert explenation here.
 
 ## Showroom Manager
 
+![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/946f4b59d5b32bdbb39cd9bed5183105cbfd6485/Documentation%7E/img/ShowroomManager_1.png)![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/946f4b59d5b32bdbb39cd9bed5183105cbfd6485/Documentation%7E/img/ShowroomManager_2.png)
+
 ## User Interface
 
 ### Sidebar
 
+![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/946f4b59d5b32bdbb39cd9bed5183105cbfd6485/Documentation%7E/img/UI_Sidebar.png)
 - Sub-Level title
 - Sub-Level subtitle
 - Use-Case buttons
@@ -23,6 +26,7 @@ insert explenation here.
 
 ### General Menu
 
+![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/946f4b59d5b32bdbb39cd9bed5183105cbfd6485/Documentation%7E/img/UI_GeneralMenu.png)![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/946f4b59d5b32bdbb39cd9bed5183105cbfd6485/Documentation%7E/img/UI_Tooltip.png)
 - Play button
 - Pause button
 - Restart button
@@ -33,22 +37,26 @@ insert explenation here.
 
 ### Focus Menu
 
+![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/946f4b59d5b32bdbb39cd9bed5183105cbfd6485/Documentation%7E/img/UI_RightSideMenu.png)
 - Return object button
 - Reset object rotation button
 
 ### Bullet Points
 
+![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/946f4b59d5b32bdbb39cd9bed5183105cbfd6485/Documentation%7E/img/UI_BulletPoints.png)
 - Title
 - Subtitle
 - Textbox
 
 ### Timeline Stepper
 
+![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/946f4b59d5b32bdbb39cd9bed5183105cbfd6485/Documentation%7E/img/Stepper.png)
 - Timeline slider
 - Step-Points
 
 ### Multi-Layer-Video-Player™ (MLVP)
 
+![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/946f4b59d5b32bdbb39cd9bed5183105cbfd6485/Documentation%7E/img/MLVP.png)
 - Play button
 - Pause button
 - Restart button
@@ -56,7 +64,13 @@ insert explenation here.
 - Timeline slider
 - Chapter markers
 - Volume slider
+- Toggle 2nd layer (possible to allow for more layers through an unused menu)
+- Toggle Side-by-Side view
+- Side-by-Side slider
 
+### Button Behavior Script
+
+![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/946f4b59d5b32bdbb39cd9bed5183105cbfd6485/Documentation%7E/img/ButtonBehavior.png)
 ## Player
 
 ## World-Space-UI
