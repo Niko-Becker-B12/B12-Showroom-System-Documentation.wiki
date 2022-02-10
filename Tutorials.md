@@ -10,8 +10,10 @@ it's coming soon™
 ### Events, events, events...
 
 Yes, we're using events to handle basically everything.
-They work fairly quick, are (mostly) easy to use and are easily understood.
+They work fairly quickly, are (mostly) easy to use, and are easily understood.
 They're also greatly optimized, generating (almost) no overhead.
+
+If you're creating events yourself, please note that events you assign inside the editor can only hold one delegate
 
 ## Creating your 1st Sub-Level
 
@@ -25,7 +27,7 @@ Wait until your newly created level is loaded and selected as the active scene.
 ### Working inside the Showroom-Manager
 
 The Showroom Manager is a huge tool and might look frightening at first.
-It's fairly easy to use though. It's also the only Larger System you need to activly use, all othere's are controlled by the Showroom-Manager.
+It's fairly easy to use though. It's also the only Larger System you need to actively use, all others are controlled by the Showroom-Manager.
 
 #### Sub-Level Features
 
@@ -39,20 +41,89 @@ The 'Project Settings'-tab allows you to toggle certain debugging features, as w
 - 'Only Level in Build' 
 	- This enables the loading screen, it also downloads data from Fairtouch
 - 'Show Debug Messages'
-	- This enables all Showroom-System related debug messages. (there's a lot going on, it's normal to have 100+ messages in a Sub-Level)
+	- This enables all Showroom-System-related debug messages. (there's a lot going on, it's normal to have 100+ messages in a Sub-Level)
 - 'Open Sidebar Menu'
 	- This is used, if a Sub-Level uses a different form of sidebar interaction (i.e Ipad)
 	- The Sidebar is technically still there, just hidden.
+	- If you want to press one of the hidden Use-Case buttons, use this function: 
+	```c#
+	PressUseCaseButtonWithoutNotice(int index)
+	 ```
 
-
-
-
-
+All settings for the Sub-Level are only active if no Use-Case is selected.
 
 #### Use-Case Features
+
+Every Use-Case can change the player's settings.
+Switching Use-Cases is easily done with the function:
+
+```c#
+SwitchUseCase(int index)
+```
+
+whereas using 
+
+```c#
+SwitchUseCase(-1)
+``` 
+
+will return you to the Sub-Level home.
+
+
 #### Using the General Menu
+
+The General Menu gets updated every time the Use-Case is switched.
+It will also update in real-time.
+
+The General Menu holds all globally used buttons like play, pause, restart, retunr home, etc.
+All buttons have separate events on a per Use-Case basis.
+
+Please keep in mind, that there are two events for the return home button.
+The first one is used to return to the Use-Case-Home-Position, but only if the player moved away from the Use-Case-Home-Position.
+The second one is globally defined inside the 'Sub-Level-Settings/General-Menu-Contents'-tab and gets used if the player is at the Use-Case-Home-Position and wants to leave the current active Use-Case.
+
+
 #### Using Bullet Points
+
+Bullet Points are 'Scriptable Objects' stored in a list on a per Use-Case basis.
+Bullet Points have a title, subtitle and contain a larger textbox, that is able to generate bullet point lists depending on the input.
+
+With the current architecture, it's possible to have multiple Bullet Points per Use-Case and with the 
+function
+```c#
+ShowroomUI/UpdateBulletPointContainer(int index)
+``` 
+you're able to update/open the desired Bullet Points.
+Even though it's possible to have multiple Bullet Points per Use-Case, 
+Fairtouch currently only allows for one set of Bullet Points per Use-Case,
+keep that in mind.
+
+Function to close the active Bullet Points:
+```c#
+ShowroomUI/CloseBulletPointContainer()
+``` 
+
 #### Using the Focus Menu
+
+The Focus Menu is used if the player is able to 'pick up' an object, rotate it and then place it back.
+It contains a back button and a reset rotation button.
+All buttons use events.
+
+Function for opening the Focus Menu:
+
+```c#
+FocusOntoObject(GameObject focusObj)
+``` 
+
+Function for closing the Focus Menu:
+
+```c#
+UnfocusObject()
+``` 
+
+For the best experience, the object should have a collider + the 'ShowroomRotateable'-script.
+You also need to define a transform, this is used for the position and rotation, once the player starts focusing onto an object.
+
 #### Using the Timeline Stepper
 #### Using the MLVP
 
