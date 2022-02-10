@@ -1,4 +1,5 @@
 
+
 # Tutorials
 
 Everything you need to know!
@@ -7,7 +8,7 @@ If anything is missing, please report it on the 'Issues'-tab, thanks.
 There's also a video-based tutorial series in the works.
 it's coming soon™
 
-### Events, events, events...
+## Events, events, events...
 
 Yes, we're using events to handle basically everything.
 They work fairly quickly, are (mostly) easy to use, and are easily understood.
@@ -132,31 +133,31 @@ You also need to define a transform, this is used for the position and rotation,
 Naming Conventions follow an easy prefix-snake-case-based style.
 Prefixes are locked to 3 letters and need to be all uppercase.
 
-#### Assets:
+### Assets:
 
 ```<OBJ>_<Object-Name>_<Additional-Name>.<filetype>```
 
-#### Meshes:
+### Meshes:
 
 ```<MSH>_<Object-Name>_<Additional-Name>_<Mesh-Name>```
 
-#### Textures:
+### Textures:
 
 ```<TEX>_<Object-Name>_<Additional-Name>_<Material-Name>_<Texture-Map-Identifier>.<Filetype>```
 
-#### Materials:
+### Materials:
 
 ```<MAT>_<Material-Name>_<Additional-Name>```
 
-#### Render-Textures:
+### Render-Textures:
 
 ```<RTX>_<Render-Texture-Name>```
 
-#### Videos:
+### Videos:
 
 ```<VID>_<Video-Name>.<Filetype>```
 
-#### Examples:
+### Examples:
 
 TEX_Sinumill500_Gearing_BaseColor.png
 
