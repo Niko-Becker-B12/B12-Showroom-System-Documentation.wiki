@@ -6,7 +6,7 @@ Everything you need to know!
 If anything is missing, please report it on the 'Issues'-tab, thanks.
 
 There's also a video-based tutorial series in the works.
-it's coming soon™
+Video tutorials are coming soon™.
 
 ## Events, events, events...
 
@@ -17,7 +17,9 @@ They're also greatly optimized, generating (almost) no overhead.
 If you're creating events yourself, please note that events you assign inside the editor can only hold one delegate,
 events assigned inside a script can have as many delegates as you want/need.
 
-## Creating your 1st Sub-Level
+One huge draw-back is, that re-naming a function or changing it's delegate type will break the event function (only applies to events set inside the editor, not inside a function).
+
+## Creating your first Sub-Level
 
 ### Creating the Scene
 
@@ -53,6 +55,13 @@ The 'Project Settings'-tab allows you to toggle certain debugging features, as w
 	 ```
 
 All settings for the Sub-Level are only active if no Use-Case is selected.
+
+Some UI related functions are not accessable through the Showroom-Manager.
+This will change in the near Future with the rework of the UI System.
+The UI-Rework will probably become version 4.0.0.
+It will also receive a new UI System for additional UI Elements/Panels.
+Those will use a docking-like system.
+Details will be announced on here soon™.
 
 #### Use-Case Features
 
