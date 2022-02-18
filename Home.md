@@ -4,6 +4,8 @@ Welcome to the B12 Showroom System Documentation!
 
 The currently online and useable Version is **3.5.5**!
 
+Hotfix **3.5.6** will release soon™.
+
 ## Showroom System Architecture
 ![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/6603e173622addeb0aa187db13d035104640565e/Documentation%7E/com.b12.showroom.systemArchitecture.svg)
 insert explenation here.
@@ -74,5 +76,13 @@ insert explenation here.
 ## Player
 
 ## World-Space-UI
+
+## The Future
+
+So, what's planned for the future?
+
+### 4.0.0:
+
+
 
 
