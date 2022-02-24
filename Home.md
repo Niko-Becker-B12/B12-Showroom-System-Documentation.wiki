@@ -4,8 +4,6 @@ Welcome to the B12 Showroom System Documentation!
 
 The currently online and useable Version is **3.5.5**!
 
-Hotfix **3.5.6** will release soon™.
-
 ## Showroom System Architecture
 ![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/6603e173622addeb0aa187db13d035104640565e/Documentation%7E/com.b12.showroom.systemArchitecture.svg)
 insert explenation here.
@@ -13,6 +11,21 @@ insert explenation here.
 ## Showroom Manager
 
 ![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/946f4b59d5b32bdbb39cd9bed5183105cbfd6485/Documentation%7E/img/ShowroomManager_1.png)![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/946f4b59d5b32bdbb39cd9bed5183105cbfd6485/Documentation%7E/img/ShowroomManager_2.png)
+### Name Spaces
+
+#### Showroom
+
+This contains everything that's related to the creation of a Sub-Level.
+
+#### Showroom.WorldSpace
+
+This contains everything that's related to world-space UI.
+
+#### Showroom.UI
+
+This is currently not an actuall name space.
+It's related to the new UI update coming with Showroom-System V4.0.0,
+and will contain everything from the standard UI to the new dockable elements.
 
 ## User Interface
 
@@ -80,6 +93,10 @@ insert explenation here.
 ## The Future
 
 So, what's planned for the future?
+
+First of "Codename: Docking-Elements" will change the way we're doing UI.
+It will integrate a System that generates entire UI-Systems on the fly with as little user engagement as possible.
+Updates coming soon™.
 
 ### 4.0.0:
 
