@@ -1,10 +1,11 @@
+## UPDATE IS CURRENTLY UNDERWAY
+
+
 # B12 Showroom System
 
 Welcome to the B12 Showroom System Documentation!
 
 The currently online and useable Version is **3.5.7**!
-
-## UPDATE IS CURRENTLY UNDERWAY
 
 
 ## Showroom System Architecture
