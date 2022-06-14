@@ -1,3 +1,4 @@
+
 ## UPDATE IS CURRENTLY UNDERWAY
 
 
@@ -6,9 +7,9 @@
 Welcome to the B12 Showroom System Documentation!
 
 The currently online and useable Version is **4.0.0**!
-Please report any upcoming issues, feature suggestions, or possible miss-information on the wiki at https://github.com/Niko-Becker-B12/B12-Showroom-System-Documentation/issues, thanks!
+Please report any upcoming issues, feature suggestions, or possible miss-information on the wiki at [Issues-Tab](https://github.com/Niko-Becker-B12/B12-Showroom-System-Documentation/issues), thanks!
 
-Tutorials can be found on the right or at https://github.com/Niko-Becker-B12/B12-Showroom-System-Documentation/wiki/Tutorials
+Tutorials can be found on the right or at [Tutorials](https://github.com/Niko-Becker-B12/B12-Showroom-System-Documentation/wiki/Tutorials)
 
 
 ## General Information
@@ -20,7 +21,9 @@ Tutorials can be found on the right or at https://github.com/Niko-Becker-B12/B12
 |SSP/Fairtouch |**X** |**X** |**✓** |
 |Modular UI |**X** |**X** |**✓** |
 |Pre-Loader|**X** |**✓** |**✓** |
-|Backwards Compatibility|**-** |**X** |**✓** |
+||**-** |**-** |**✓** |
+||**-** |**-** |**✓** |
+||**-** |**-** |**✓** |
 
 ### Name Spaces
 
@@ -34,11 +37,14 @@ This is currently not an actual namespace.
 It's related to the new UI update coming with **Showroom-System V4.0.0**,
 and will contain everything from the standard UI to the new dockable elements.
 
+![Test](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/Sidebar_1.gif)
+
 #### Showroom.WorldSpace
 
 This contains everything that's related to world-space UI.
 
 ## Showroom Manager (Codename: Core)
+
 
 ## Showroom UI (Codename: Docking-Elements)
 
@@ -58,5 +64,3 @@ This will create a data container with all the necessary stuff included.
 Right now, it's unclear if the **Events** can be re-used/copied at all.
 Depending on the possibility of copying over Events, **Bridge** will be a very useful tool, otherwise, it's better 
 than copying everything by hand, but not as quick/easy to re-use older projects/scenes.
-
-
