@@ -21,9 +21,9 @@ Tutorials can be found on the right or at [Tutorials](https://github.com/Niko-Be
 |SSP/Fairtouch |**X** |**X** |**✓** |
 |Modular UI |**X** |**X** |**✓** |
 |Pre-Loader|**X** |**✓** |**✓** |
-||**-** |**-** |**✓** |
-||**-** |**-** |**✓** |
-||**-** |**-** |**✓** |
+||**-** |**-** |**-** |
+||**-** |**-** |**-** |
+||**-** |**-** |**-** |
 
 ### Name Spaces
 
@@ -49,6 +49,10 @@ This contains everything that's related to world-space UI.
 #### Sidebar
 
 ![Test](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/Sidebar_1.gif)
+
+#### Menu Foil
+
+![Test](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/MenuFoil_1.gif)
 
 #### General Menu
 
