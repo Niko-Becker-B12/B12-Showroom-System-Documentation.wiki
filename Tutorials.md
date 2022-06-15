@@ -1,6 +1,3 @@
-
-
-
 # Tutorials
 
 Everything you need to know!
@@ -18,7 +15,7 @@ They're also greatly optimized, generating (almost) no overhead.
 If you're creating events yourself, please note that events you assign inside the editor can only hold one delegate,
 events assigned inside a script can have as many delegates as you want/need.
 
-One huge draw-back is, that re-naming a function or changing it's delegate type will break the event function (only applies to events set inside the editor, not inside a function).
+One huge drawback is, that re-naming a function or changing its delegate type will break the event function (only applies to events set inside the editor, not inside a function).
 
 ## Creating your first Sub-Level
 
@@ -26,7 +23,7 @@ One huge draw-back is, that re-naming a function or changing it's delegate type 
 
 Start by going to the toolbar and selecting 'File' and then 'New Scene'.
 In the 'Create New Scene'-window select the 'Sub-Level Template'-scene.
-This will then open the explorer. In there create a name, following the Sub-Level naming convention and press 'Save'.
+This will then open the explorer. In there create a name, following the Sub-Level naming convention, and press 'Save'.
 Wait until your newly created level is loaded and selected as the active scene.
 
 ![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/NewSceneDialog.gif)
@@ -40,7 +37,7 @@ It's fairly easy to use though. It's also the only Larger System you need to act
 
 This is where you should start.
 Start by changing the 'Sub-Level Name', 'Sub-Level Sub-Title', and the 'Sub-Level ID'.
-You'll also need a 'Sub-Level Home Camera' this marks the position, rotation, and FOV for the player to move to and to return to.
+You'll also need a 'Sub-Level Home Camera' this marks the position, rotation, and FOV for the player to move to and return to.
 You're also able to create 'Function-Blocks', which define what should happen, once the level gets loaded.
 
 The 'Project Settings'-tab allows you to toggle certain debugging features, as well as features used in certain use cases.
@@ -48,24 +45,24 @@ The 'Project Settings'-tab allows you to toggle certain debugging features, as w
 - 'Only Level in Build' 
 	- This enables the loading screen, it also downloads data from Fairtouch
 - 'Show Debug Messages'
-	- This enables all Showroom-System-related debug messages. (there's a lot going on, it's normal to have 100+ messages in a Sub-Level)
+	- This enables all Showroom-System-related debug messages. (a lot is going on, it's normal to have 100+ messages in a Sub-Level)
 - 'Open Sidebar Menu'
 	- This is used, if a Sub-Level uses a different form of sidebar interaction (i.e Ipad)
 	- The Sidebar is technically still there, just hidden.
 	- If you want to press one of the hidden Use-Case buttons, use this function: 
 	```c#
-	//The given Index needs to be larger then -1
+	//The given Index needs to be larger than -1
 	PressUseCaseButtonWithoutNotice(int index)
 	 ```
 
 All settings for the Sub-Level are only active if no Use-Case is selected.
 
-Some UI related functions are not accessable through the Showroom-Manager.
-This will change in the near Future with the rework of the UI System.
+Some UI-related functions are not accessible through the Showroom-Manager.
+This will change in the near future with the rework of the UI System.
 The UI-Rework will probably become version 4.0.0.
 It will also receive a new UI System for additional UI Elements/Panels.
 Those will use a docking-like system.
-Details will be announced on here soon™.
+Details will be announced here soon™.
 
 #### Use-Case Features
 
@@ -90,7 +87,7 @@ will return you to the Sub-Level home.
 The General Menu gets updated every time the Use-Case is switched.
 It will also update in real-time.
 
-The General Menu holds all globally used buttons like play, pause, restart, retunr home, etc.
+The General Menu holds all globally used buttons like play, pause, restart, return home, etc.
 All buttons have separate events on a per Use-Case basis.
 
 Please keep in mind, that there are two events for the return home button.
@@ -101,9 +98,9 @@ The second one is globally defined inside the 'Sub-Level-Settings/General-Menu-C
 #### Using Bullet Points
 
 Bullet Points are 'Scriptable Objects' stored in a list on a per Use-Case basis.
-Bullet Points have a title, subtitle and contain a larger textbox, that is able to generate bullet point lists depending on the input.
+Bullet Points have a title, subtitle, and contain a larger textbox, that is able to generate bullet point lists depending on the input.
 
-With the current architecture, it's possible to have multiple Bullet Points per Use-Case and with the 
+With the current architecture, it's possible to have multiple Bullet Points per Use-Case, and with the 
 function
 ```c#
 ShowroomUI/UpdateBulletPointContainer(int index)
@@ -120,7 +117,7 @@ ShowroomUI/CloseBulletPointContainer()
 
 #### Using the Focus Menu
 
-The Focus Menu is used if the player is able to 'pick up' an object, rotate it and then place it back.
+The Focus Menu is used if the player is able to 'pick up' an object, rotate it, and then place it back.
 It contains a back button and a reset rotation button.
 All buttons use events.
 
@@ -136,14 +133,14 @@ Function for closing the Focus Menu:
 UnfocusObject()
 ``` 
 
-Function for reseting the objects rotation:
+Function for resetting the object's rotation:
 
 ```c#
 ResetCurrentObjRotation()
 ``` 
 
 For the best experience, the object should have a collider + the 'ShowroomRotateable'-script.
-You also need to define a transform, this is used for the position and rotation, once the player starts focusing onto an object.
+You also need to define a transform, this is used for the position and rotation, once the player starts focusing on an object.
 
 #### Using the Timeline Stepper
 #### Using the MLVP
@@ -151,7 +148,7 @@ You also need to define a transform, this is used for the position and rotation,
 #### Using the Button Behavior
 
 The Button Behavior script is used for buttons and object interactions in general.
-it's possible to use it on ui elements, but also on normal gameobjects.
+it's possible to use it on UI elements, but also on normal game objects.
 
 ## Naming Conventions are your Friends
 
