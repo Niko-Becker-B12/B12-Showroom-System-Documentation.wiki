@@ -38,11 +38,7 @@ It's related to the new UI update coming with **Showroom-System V4.0.0**,
 and will contain everything from the standard UI to the new dockable elements.
 
 
-|||
-|:-:|:-:|
-|![![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System/6603e173622addeb0aa187db13d035104640565e/Documentation%7E/com.b12.showroom.systemArchitecture.svg)](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/Sidebar_.gif)|Test |
-
-![Test](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/Sidebar_1.gif)
+![Test](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/Sidebar_1.gif =512x512)
 
 #### Showroom.WorldSpace
 
