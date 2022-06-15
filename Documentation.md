@@ -33,12 +33,7 @@ This contains everything that's related to the creation of a Sub-Level.
 
 #### Showroom.UI
 
-This is currently not an actual namespace.
-It's related to the new UI update coming with **Showroom-System V4.0.0**,
-and will contain everything from the standard UI to the new dockable elements.
-
-
-![Test](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/Sidebar_1.gif)
+This contains everything that's related to UI and **Docking Elements**.
 
 #### Showroom.WorldSpace
 
@@ -48,6 +43,16 @@ This contains everything that's related to world-space UI.
 
 
 ## Showroom UI (Codename: Docking-Elements)
+
+### Base UI-Modules
+
+#### Sidebar
+
+![Test](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/Sidebar_1.gif)
+
+#### General Menu
+
+![Test](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/GeneralMenu_1.gif)
 
 ## Showroom World-Space UI (Codename: World-Space)
 
