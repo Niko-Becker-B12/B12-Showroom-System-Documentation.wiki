@@ -1,5 +1,6 @@
 
 
+
 # Tutorials
 
 Everything you need to know!
@@ -28,6 +29,8 @@ In the 'Create New Scene'-window select the 'Sub-Level Template'-scene.
 This will then open the explorer. In there create a name, following the Sub-Level naming convention and press 'Save'.
 Wait until your newly created level is loaded and selected as the active scene.
 
+![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/NewSceneDialog.gif)
+
 ### Working inside the Showroom-Manager
 
 The Showroom Manager is a huge tool and might look frightening at first.
@@ -51,6 +54,7 @@ The 'Project Settings'-tab allows you to toggle certain debugging features, as w
 	- The Sidebar is technically still there, just hidden.
 	- If you want to press one of the hidden Use-Case buttons, use this function: 
 	```c#
+	//The given Index needs to be larger then -1
 	PressUseCaseButtonWithoutNotice(int index)
 	 ```
 
@@ -132,11 +136,22 @@ Function for closing the Focus Menu:
 UnfocusObject()
 ``` 
 
+Function for reseting the objects rotation:
+
+```c#
+ResetCurrentObjRotation()
+``` 
+
 For the best experience, the object should have a collider + the 'ShowroomRotateable'-script.
 You also need to define a transform, this is used for the position and rotation, once the player starts focusing onto an object.
 
 #### Using the Timeline Stepper
 #### Using the MLVP
+
+#### Using the Button Behavior
+
+The Button Behavior script is used for buttons and object interactions in general.
+it's possible to use it on ui elements, but also on normal gameobjects.
 
 ## Naming Conventions are your Friends
 
@@ -171,7 +186,7 @@ Prefixes are locked to 3 letters and need to be all uppercase.
 
 TEX_Sinumill500_Gearing_BaseColor.png
 
-MSH_Sinumill500_HDIDisplay
+MSH_Sinumill500_Display
 
 MAT_Sinumill500_GlossyWhitePaint
 
