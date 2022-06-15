@@ -38,6 +38,3 @@ MAT_Sinumill500_GlossyWhitePaint
 RTX_Sinumill500_UI_Overlay
 
 VID_Sinumill500_UI_Video
-
-
-> Written with [StackEdit](https://stackedit.io/).
