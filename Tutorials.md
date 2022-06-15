@@ -1,200 +1,80 @@
-# Tutorials
 
-Everything you need to know!
-If anything is missing, please report it on the 'Issues'-tab, thanks.
+# UPDATE IS CURRENTLY UNDERWAY
 
-There's also a video-based tutorial series in the works.
-Video tutorials are coming soon™.
 
-## Events, events, events...
+# B12 Showroom System
 
-Yes, we're using events to handle basically everything.
-They work fairly quickly, are (mostly) easy to use, and are easily understood.
-They're also greatly optimized, generating (almost) no overhead.
+Welcome to the B12 Showroom System Documentation!
 
-If you're creating events yourself, please note that events you assign inside the editor can only hold one delegate,
-events assigned inside a script can have as many delegates as you want/need.
+The currently online and useable Version is **4.0.0**!
+Please report any upcoming issues, feature suggestions, or possible miss-information on the wiki at [Issues-Tab](https://github.com/Niko-Becker-B12/B12-Showroom-System-Documentation/issues), thanks!
 
-One huge drawback is, that re-naming a function or changing its delegate type will break the event function (only applies to events set inside the editor, not inside a function).
+Tutorials can be found on the right or at [Tutorials](https://github.com/Niko-Becker-B12/B12-Showroom-System-Documentation/wiki/Tutorials)
 
-## Creating your first Sub-Level
 
-### Creating the Scene
+## General Information
 
-Start by going to the toolbar and selecting 'File' and then 'New Scene'.
-In the 'Create New Scene'-window select the 'Sub-Level Template'-scene.
-This will then open the explorer. In there create a name, following the Sub-Level naming convention, and press 'Save'.
-Wait until your newly created level is loaded and selected as the active scene.
+## Version Difference
 
-![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/NewSceneDialog.gif)
+| Function | Showroom-System 2.0 (21Q1 - 21Q3) | Showroom-System 3.0 (21Q3 - 22Q2) | Showroom-System 4.0 (22Q2 - ∞) |
+|:-:|:-:|:-:|:-:|
+|SSP/Fairtouch |**X** |**X** |**✓** |
+|Modular UI |**X** |**X** |**✓** |
+|Pre-Loader|**X** |**✓** |**✓** |
+||**-** |**-** |**-** |
+||**-** |**-** |**-** |
+||**-** |**-** |**-** |
 
-### Working inside the Showroom-Manager
+### Name Spaces
 
-The Showroom Manager is a huge tool and might look frightening at first.
-It's fairly easy to use though. It's also the only Larger System you need to actively use, all others are controlled by the Showroom-Manager.
+#### Showroom
 
-#### Sub-Level Features
+This contains everything that's related to the creation of a Sub-Level.
 
-This is where you should start.
-Start by changing the 'Sub-Level Name', 'Sub-Level Sub-Title', and the 'Sub-Level ID'.
-You'll also need a 'Sub-Level Home Camera' this marks the position, rotation, and FOV for the player to move to and return to.
-You're also able to create 'Function-Blocks', which define what should happen, once the level gets loaded.
+#### Showroom.UI
 
-The 'Project Settings'-tab allows you to toggle certain debugging features, as well as features used in certain use cases.
+This contains everything that's related to UI and **Docking Elements**.
 
-- 'Only Level in Build' 
-	- This enables the loading screen, it also downloads data from Fairtouch
-- 'Show Debug Messages'
-	- This enables all Showroom-System-related debug messages. (a lot is going on, it's normal to have 100+ messages in a Sub-Level)
-- 'Open Sidebar Menu'
-	- This is used, if a Sub-Level uses a different form of sidebar interaction (i.e Ipad)
-	- The Sidebar is technically still there, just hidden.
-	- If you want to press one of the hidden Use-Case buttons, use this function: 
-	```c#
-	//The given Index needs to be larger than -1
-	PressUseCaseButtonWithoutNotice(int index)
-	 ```
+#### Showroom.WorldSpace
 
-All settings for the Sub-Level are only active if no Use-Case is selected.
+This contains everything that's related to world-space UI.
 
-Some UI-related functions are not accessible through the Showroom-Manager.
-This will change in the near future with the rework of the UI System.
-The UI-Rework will probably become version 4.0.0.
-It will also receive a new UI System for additional UI Elements/Panels.
-Those will use a docking-like system.
-Details will be announced here soon™.
+## Showroom Manager (Codename: Core)
 
-#### Use-Case Features
 
-Every Use-Case can change the player's settings.
-Switching Use-Cases is easily done with the function:
+## Showroom UI (Codename: Docking-Elements)
 
-```c#
-SwitchUseCase(int index)
-```
+### Base UI-Modules
 
-whereas using 
+#### Sidebar
 
-```c#
-SwitchUseCase(-1)
-``` 
+![Test](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/Sidebar_1.gif)
 
-will return you to the Sub-Level home.
+#### Menu Foil
 
+![Test](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/MenuFoil_1.gif)
 
-#### Using the General Menu
+#### General Menu
 
-The General Menu gets updated every time the Use-Case is switched.
-It will also update in real-time.
+![Test](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/GeneralMenu_1.gif)
+#### Timeline Stepper
 
-The General Menu holds all globally used buttons like play, pause, restart, return home, etc.
-All buttons have separate events on a per Use-Case basis.
+![](https://raw.githubusercontent.com/Niko-Becker-B12/B12-Showroom-System-Documentation/main/Documentation%7E/img/New/TimelineStepper_1.gif)
 
-Please keep in mind, that there are two events for the return home button.
-The first one is used to return to the Use-Case-Home-Position, but only if the player moved away from the Use-Case-Home-Position.
-The second one is globally defined inside the 'Sub-Level-Settings/General-Menu-Contents'-tab and gets used if the player is at the Use-Case-Home-Position and wants to leave the current active Use-Case.
 
+## Showroom World-Space UI (Codename: World-Space)
 
-#### Using Bullet Points
+## The Future
 
-Bullet Points are 'Scriptable Objects' stored in a list on a per Use-Case basis.
-Bullet Points have a title, subtitle, and contain a larger textbox, that is able to generate bullet point lists depending on the input.
+So, what's planned for the future?
 
-With the current architecture, it's possible to have multiple Bullet Points per Use-Case, and with the 
-function
-```c#
-ShowroomUI/UpdateBulletPointContainer(int index)
-``` 
-you're able to update/open the desired Bullet Points.
-Even though it's possible to have multiple Bullet Points per Use-Case, 
-Fairtouch currently only allows for one set of Bullet Points per Use-Case,
-keep that in mind.
+First of all, "**Codename: Docking-Elements**" will change the way we're doing UI.
+It will integrate a System that generates entire UI-Systems on the fly with as little user engagement as possible. Also better integration and useability for the World-Space-UI-Elements. So they can be controlled through the **Showroom-Manager**.
+Updates coming soon™.
 
-Function to close the active Bullet Points:
-```c#
-ShowroomUI/CloseBulletPointContainer()
-``` 
-
-#### Using the Focus Menu
-
-The Focus Menu is used if the player is able to 'pick up' an object, rotate it, and then place it back.
-It contains a back button and a reset rotation button.
-All buttons use events.
-
-Function for opening the Focus Menu:
-
-```c#
-FocusOntoObject(GameObject focusObj)
-``` 
-
-Function for closing the Focus Menu:
-
-```c#
-UnfocusObject()
-``` 
-
-Function for resetting the object's rotation:
-
-```c#
-ResetCurrentObjRotation()
-``` 
-
-For the best experience, the object should have a collider + the 'ShowroomRotateable'-script.
-You also need to define a transform, this is used for the position and rotation, once the player starts focusing on an object.
-
-#### Using the Timeline Stepper
-#### Using the MLVP
-
-#### Using the Button Behavior
-
-The Button Behavior script is used for buttons and object interactions in general.
-it's possible to use it on UI elements, but also on normal game objects.
-
-## Naming Conventions are your Friends
-
-Naming Conventions follow an easy prefix-snake-case-based style.
-Prefixes are locked to 3 letters and need to be all uppercase.
-
-### Assets:
-
-```<OBJ>_<Object-Name>_<Additional-Name>.<filetype>```
-
-### Meshes:
-
-```<MSH>_<Object-Name>_<Additional-Name>_<Mesh-Name>```
-
-### Textures:
-
-```<TEX>_<Object-Name>_<Additional-Name>_<Material-Name>_<Texture-Map-Identifier>.<Filetype>```
-
-### Materials:
-
-```<MAT>_<Material-Name>_<Additional-Name>```
-
-### Render-Textures:
-
-```<RTX>_<Render-Texture-Name>```
-
-### Videos:
-
-```<VID>_<Video-Name>.<Filetype>```
-
-### Examples:
-
-TEX_Sinumill500_Gearing_BaseColor.png
-
-MSH_Sinumill500_Display
-
-MAT_Sinumill500_GlossyWhitePaint
-
-RTX_Sinumill500_UI_Overlay
-
-VID_Sinumill500_UI_Video
-
-
-## I've done goofed, what now?
-
-Strictly speaking, there's no way to actually break the entire system and to start back and square one.
-The only known 'game-breaking'-bugs are related to updating projects to newer Showroom-system versions (i.e Legacy 2.0 -> 3.0 and beyond).
-
-If you're able to find any smaller bugs or 'game-breaking'-bugs, then please report them and post them onto the 'Issues'-tab.
+The 4.0.0 Update will also contain the Editor extension we're calling "**Showroom-Bridge**".
+**Bridge** will be used to retrieve data stored inside of older projects/scenes.
+This will create a data container with all the necessary stuff included.
+Right now, it's unclear if the **Events** can be re-used/copied at all.
+Depending on the possibility of copying over Events, **Bridge** will be a very useful tool, otherwise, it's better 
+than copying everything by hand, but not as quick/easy to re-use older projects/scenes.
